@@ -4,7 +4,7 @@ Unfortunately, when it comes to successfully running a business on a tight budge
 
 Let’s take a look at how you can use the following proven and digital marketing tactics and ways to grow your business:
 
-
+![facebook marketing](https://drive.google.com/file/d/1bTWHPhueGDpNO094G6uw__LffV171MKX/view?usp=sharing)
 
 **Publish a weekly blog that’s worth reading**
 
